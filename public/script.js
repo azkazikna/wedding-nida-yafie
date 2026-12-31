@@ -207,7 +207,7 @@ function siapkanUcapan() {
 
   const muat = async () => {
     try {
-      const res = await fetch('api/ucapan');
+      const res = await fetch('ucapan.php');
       if (!res.ok) throw new Error(res.status);
       const semua = await res.json();
       daftar.replaceChildren(...semua.map(({ nama, ucapan }) => {
@@ -237,7 +237,7 @@ function siapkanUcapan() {
     kirim.textContent = 'Mengirim...';
     $('#galat').textContent = '';
     try {
-      const res = await fetch('api/ucapan', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(isi()) });
+      const res = await fetch('ucapan.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(isi()) });
       if (!res.ok) throw new Error(res.status);
       form.hidden = true;
       $('#terima-kasih').hidden = false;

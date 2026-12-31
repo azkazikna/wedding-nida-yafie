@@ -1,0 +1,37 @@
+{"waktu":"2025-11-12T15:20:40.683Z","nama":"Sepasang Selamanya","hadir":false,"ucapan":"Happy wedding, Nida & Yafie! Semoga selalu penuh cinta, bahagia dan menjadi sepasang selamanya💖"}
+{"waktu":"2025-12-20T12:44:47.752Z","nama":"Aulia Urrahmi","hadir":true,"ucapan":"Happy wedding, Nida & husband\nMay this new chapter be your most beautiful journey ♡ ♡ \nberkah selalu dan sakinah, mawaddah,warahmah. 🤍"}
+{"waktu":"2025-12-20T12:56:56.862Z","nama":"Fire","hadir":true,"ucapan":"Ciee, happy wedding Nda & Yafie!!! Semoga selalu diberi kebahagian teruss 💖"}
+{"waktu":"2025-12-20T13:03:36.520Z","nama":"Shabrina","hadir":true,"ucapan":"Happy wedding Nida & suami! Semoga selalu berbahagia dan diberikan berkah. Sakinah, mawaddah, warahmah❤️"}
+{"waktu":"2025-12-20T15:12:24.504Z","nama":"Adelia Meidina","hadir":true,"ucapan":"lancar-lancar nda sayangku, selamat berbahagia🥹❤️"}
+{"waktu":"2025-12-20T16:04:51.109Z","nama":"Vena","hadir":true,"ucapan":"Selamaatt ndaa, cant wait to see beautifull bride ever! Semoga lancar sampai hari H dan jadi keluarga samawa yaa."}
+{"waktu":"2025-12-20T16:18:32.747Z","nama":"Pyonblox aka Mega cangtik","hadir":true,"ucapan":"Anjay gurinjay bajay menamatkan good ending, kata ilam semoga samawa dan dilancarkan sampe hari H yaa. Ueueuue, kita masih bisa main roblox kan ?🥺🥺🥺🥺 Titip salam buat boy"}
+{"waktu":"2025-12-21T11:07:52.417Z","nama":"Michelle","hadir":false,"ucapan":"Waaaa happy wedding nida & suamii!! semoga selalu bahagia, dilancarkan semuanyaa yaa.. sakinah, mawaddah, warahmah🤍🤍🤍"}
+{"waktu":"2025-12-22T12:33:28.063Z","nama":"Wiwin Winarti","hadir":true,"ucapan":"Barakallah untuk pengantin berdua"}
+{"waktu":"2025-12-22T13:23:38.788Z","nama":"dr. Shelly Prihatini & Ikhsan \"Kiboy\"","hadir":true,"ucapan":"Barakallahu laka wa baarakaa alaika wa jamaa bainakumaa fii khoir \nMudah-mudahan Allah SWT memberkatimu, baik ketika senang maupun susah dan selalu mengumpulkan kamu berdua pada kebaikan.\""}
+{"waktu":"2025-12-22T18:56:00.759Z","nama":"Mella Yusnita","hadir":true,"ucapan":"Barokallah, semoga menjadi kelg yang samawa. Ngiring bingaahhh...:)"}
+{"waktu":"2025-12-23T04:33:11.585Z","nama":"Lisa Larastuty","hadir":true,"ucapan":"Barakallahu laka wa baraka 'alaika wa  jama'a bainakuma fi khoir"}
+{"waktu":"2025-12-24T11:59:37.007Z","nama":"Eko Budi Santoso","hadir":true,"ucapan":"Doa Kepada Pengantin\n\nبَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِيْ خَيْرٍ\n\n*Baarokallaahu laka wa baaroka 'alaika wa jama'a bainakumaa fii khoirin*.\n\nSemoga Allah memberkahimu di waktu bahagia dan memberkahimu di waktu susah, dan semoga Allah menyatukan kalian berdua dalam kebaikan."}
+{"waktu":"2025-12-24T12:02:14.849Z","nama":"Ibunda ua Neneng","hadir":true,"ucapan":"Selamat menempuh hidup baru, semoga samawa"}
+{"waktu":"2025-12-24T12:10:10.014Z","nama":"Yuddi Masyuddi S & kel","hadir":true,"ucapan":"Turut berbahagia....semoga sakinah..mawadah dan warahmah..until jannah...Aamiinn Yra.."}
+{"waktu":"2025-12-24T13:06:57.241Z","nama":"Nendy","hadir":true,"ucapan":"Selamat menempuh hidup baru, semoga menjadi keluarga yang \"SAMAWA\", Aamiin..."}
+{"waktu":"2025-12-24T16:08:47.276Z","nama":"Barkah","hadir":true,"ucapan":"Selamat yaa... semoga lancsr sampai hari H dan menjadi keluarga Samawa 🙏"}
+{"waktu":"2025-12-24T22:05:26.216Z","nama":"Andi Hermawan Pensiunan Telkom","hadir":false,"ucapan":"Selamat untuk Ananda Nida & Yafie , selamat mengarungi kehidupan rumah tangga, membangun keluarga yang Sakinah Mawadah Warahmah, memperoleh keturunan yang Sholeh/sholehah sehat jasmani rohani. Aamiin ya robbal'aalaamiin"}
+{"waktu":"2025-12-27T08:27:58.818Z","nama":"Andi Wibisono","hadir":false,"ucapan":"Semoga ananda berdua akan membina rumah tangga yg indah dalam ridho dan lindungan Allah SWT"}
+{"waktu":"2025-12-28T14:33:12.719Z","nama":"Rissya","hadir":true,"ucapan":"Samawa nidaaa & pasangan, semogaa lancar sampe hari H yaa✨"}
+{"waktu":"2025-12-29T17:18:12.586Z","nama":"Gungun Gunawan","hadir":true,"ucapan":"Barakallah...samawa.."}
+{"waktu":"2026-01-01T04:45:37.759Z","nama":"Sadjidin jln Gading Utama Timur 37","hadir":true,"ucapan":"InsyaAllah hidup bahagia sakinah dengan penuh rahmat Nya."}
+{"waktu":"2026-01-01T05:29:48.709Z","nama":"Audi","hadir":true,"ucapan":"Happy wedding Pitu! Semoga lancar sampai hari H"}
+{"waktu":"2026-01-01T07:34:52.942Z","nama":"Agus dedi setiadi","hadir":true,"ucapan":"Ngiring bingah,nmugia janten rumah tanggi nu sakinah mawadah warohmah barokah. Dikaruniai keturunan yg sholeh sholehah"}
+{"waktu":"2026-01-01T21:22:08.645Z","nama":"Risnandi","hadir":true,"ucapan":"Semoga jadi keluarga SaMaWa"}
+{"waktu":"2026-01-02T01:47:03.497Z","nama":"Pinto -Tri","hadir":true,"ucapan":"Barokallah."}
+{"waktu":"2026-01-02T03:27:05.851Z","nama":"Oom Maman & Tanten Iyay ( keluarga Bekasi)","hadir":false,"ucapan":"Selamat berbahagia mudah2an menjadi keluarga yang Samawa ,berbahagia selalu. Aamiiin Salam untuk semua keluarga 🙏🙏🙏"}
+{"waktu":"2026-01-02T13:16:13.683Z","nama":"Eko Cahyadi","hadir":false,"ucapan":"Barokallaahu laka wa baroka'alaika wa jama'a bainakumaa fii khoir .. Wilujeng a Yafie & teh Nida .. Mugi sing janten keluarga samawa .. aamiin"}
+{"waktu":"2026-01-02T20:07:41.364Z","nama":"Puteri","hadir":false,"ucapan":"Happy wedding Nida dan swamii!!, Paling ditunggu-tunggu ini semasa kuliah hihihi, semoga lancar dan sakinah ma waddah wa rohmah till jannah ya!, bahagia selalu~🥰"}
+{"waktu":"2026-01-03T01:21:23.958Z","nama":"Hasanah","hadir":true,"ucapan":"Semoga selalu bahagia dan penuh keberkahan"}
+{"waktu":"2026-01-03T01:47:56.102Z","nama":"drg Rahmi Firda Kusumawati","hadir":true,"ucapan":"semoga sakinah mawadah warrahmah"}
+{"waktu":"2026-01-03T02:06:06.092Z","nama":"Wadi hidayat","hadir":true,"ucapan":"Selamat buat mempelai, Semoga menjadi keluarga yg samawa"}
+{"waktu":"2026-01-03T04:16:58.448Z","nama":"Jandy Aditya","hadir":true,"ucapan":"Selamat untuk Pitu semoga menjadi keluarga yang sakinah mawaddah dan warrahmah"}
+{"waktu":"2026-01-03T04:26:53.096Z","nama":"Koko dan Istri","hadir":false,"ucapan":"Selamat buat Nida dan Yafie, semoga jadi keluarga Samawa.. Sehat sehat terus..Amin YRA"}
+{"waktu":"2026-01-03T04:40:39.562Z","nama":"Sugi Pamilih","hadir":true,"ucapan":"Turut berbahagia atas pernikahan ananda Yafie dan Nida semoga sakinah mawaddah wa rohmah dan segera dikaruniai keturunan yang sholih dan sholihah qurrota'ayun"}
+{"waktu":"2026-01-03T05:35:36.453Z","nama":"Gita","hadir":true,"ucapan":"happy wedding!"}
+{"waktu":"2026-01-03T06:48:25.101Z","nama":"drg sri widiawati","hadir":true,"ucapan":"Smoga bahagia"}
