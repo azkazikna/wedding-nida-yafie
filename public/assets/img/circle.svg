@@ -1,0 +1,17 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Circle">
+<g id="Ellipse 3" filter="url(#filter0_b_4086_144833)">
+<circle cx="10" cy="10" r="10" fill="#EBCAD2"/>
+</g>
+<circle id="Ellipse 2" cx="10" cy="10" r="7.5" fill="white" stroke="#93495B"/>
+<circle id="Ellipse 1" cx="10" cy="10" r="5" fill="#93495B"/>
+</g>
+<defs>
+<filter id="filter0_b_4086_144833" x="-4" y="-4" width="28" height="28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="2"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_4086_144833"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_4086_144833" result="shape"/>
+</filter>
+</defs>
+</svg>
